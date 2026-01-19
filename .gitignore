@@ -1,0 +1,43 @@
+# Build artifacts
+*.o
+*.obj
+*.exe
+*.a
+*.so
+*.dylib
+*.dll
+
+# CMake
+cmake-build-debug/
+cmake-build-release/
+cmake-build-*/
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+Makefile
+*.cmake
+
+# CLion IDE
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# Output files from assembler
+*.am
+*.ob
+*.ent
+*.ext
+
+# OS specific
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*~
+*.swp
+*.swo
+*.tmp
+
+# Dependencies (if any)
+*.dep
